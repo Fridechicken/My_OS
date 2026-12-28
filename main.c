@@ -1,5 +1,9 @@
 #include <stdio.h>
 int main() {
-	printf("Hello World!\n");
+	int x = 10;
+	int* ptr = &x;
+	printf("%d\n",*ptr);
+	*ptr = 25;
+	printf("%d\n", x);
 	return 0;
 }
